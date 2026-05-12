@@ -73,11 +73,10 @@ The pipeline follows these stages:
 
 # Knowledge Graph Visualization
 
-> Add your graph visualization screenshot below
 
-```md
+
 ![Knowledge Graph](./assets/graphedge.png)
-```
+
 
 ---
 
@@ -85,17 +84,15 @@ The pipeline follows these stages:
 
 ## Example Query
 
-```text
-How does reinforcement learning improve process scheduling in Linux systems?
-```
+
+What was the allocated budget to healthcare by the government of india ?
+
 
 ## Generated Response
 
-> Add generated response screenshot below
 
-```md
-![Generated Response](./assets/query and response.png)
-```
+![Generated Response](./assets/query_and_response.png)
+
 
 ---
 
@@ -114,11 +111,9 @@ The project implements custom evaluation modules for measuring:
 
 # Evaluation Results
 
-> Add evaluation graphs/charts below
 
-```md
 ![Evaluation Results](./assets/metrics.png)
-```
+
 
 ---
 
