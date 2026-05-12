@@ -1,6 +1,6 @@
 # Graph-RAG Knowledge Retrieval System
 
-![Banner](./assets/banner.png)
+![Banner](./assets/KG_banner.png)
 
 > A scalable Knowledge Graph–based Retrieval-Augmented Generation (Graph-RAG) framework for multi-hop reasoning, contextual retrieval, and hallucination-aware response generation using Large Language Models.
 
